@@ -1731,6 +1731,16 @@
       "year": "1667",
       "editionYear": "2023",
       "rating": null
+    },
+    {
+      "id": "kipling-jungle-book-1893-1895-ed2013",
+      "original": "The Jungle Book",
+      "ru": "Книга джунглей",
+      "en": "The Jungle Book",
+      "author": "Редьярд Киплинг",
+      "year": "1893–1895",
+      "editionYear": "2013",
+      "rating": null
     }
   ]
 }
