@@ -459,6 +459,16 @@
       "year": "1922",
       "editionYear": "2007",
       "rating": 6
+    },
+    {
+      "id": "dostoevsky-gospodin-prokharchin-1846",
+      "original": "Господин Прохарчин",
+      "ru": "Господин Прохарчин",
+      "en": "Mr. Prokharchin",
+      "author": "Фёдор Михайлович Достоевский",
+      "year": "1846",
+      "editionYear": "Не указано",
+      "rating": 4
     }
   ],
   "queue": [
